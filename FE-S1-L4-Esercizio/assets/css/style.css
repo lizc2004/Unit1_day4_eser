@@ -10,7 +10,7 @@ body {
 
 /* HEADER */
 header {
-  width: 800px;
+  width: 600px;
   margin: 20px auto;
   background-color: aqua;
   color: white;
@@ -40,7 +40,7 @@ nav a {
 
 /* MAIN */
 main {
-  width: 800px;
+  width: 600px;
   margin: 20px auto;
 }
 
