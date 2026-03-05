@@ -1,0 +1,127 @@
+/* IMPOSTAZIONI GENERALI */
+body {
+  font-family: "Poppins", sans-serif;
+  background-image: url("../img/sfondo.png");
+  background-repeat: repeat;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  background-color: #1b1b3a;
+  color: white;
+  padding: 20px;
+}
+
+header img {
+  width: 150px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* MAIN */
+main {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ELEMENTI NEL MAIN - ARTICLE */
+article {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+article h2 {
+  font-size: 28px;
+}
+
+article p {
+  margin: 10px 0;
+}
+
+/* TABELLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th {
+  background-color: #3f57a6;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* FORM */
+form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+input {
+  padding: 10px;
+  margin-top: 10px;
+  width: 70%;
+}
+
+button {
+  padding: 10px;
+  background-color: #3f57a6;
+  color: white;
+  border: none;
+}
+
+/* ELEMENTI NELL' ASIDE */
+aside {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+aside article {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  background-color: #2e3b44;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+footer a {
+  color: #8cc3ff;
+}
