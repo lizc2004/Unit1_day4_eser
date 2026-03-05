@@ -10,10 +10,12 @@ body {
 
 /* HEADER */
 header {
-  text-align: center;
-  background-color: #1b1b3a;
+  width: 800px;
+  margin: 20px auto;
+  background-color: aqua;
   color: white;
-  padding: 20px;
+  text-align: center;
+  padding: 30px;
 }
 
 header img {
@@ -38,8 +40,8 @@ nav a {
 
 /* MAIN */
 main {
-  max-width: 900px;
-  margin: auto;
+  width: 800px;
+  margin: 20px auto;
 }
 
 /* ELEMENTI NEL MAIN - ARTICLE */
@@ -47,7 +49,6 @@ article {
   background-color: white;
   padding: 20px;
   margin-bottom: 20px;
-  border-radius: 5px;
 }
 
 article h2 {
